@@ -296,6 +296,24 @@ class ProviderAuditorTest(unittest.TestCase):
                 }
             )
 
+    def test_repository_root_is_a_valid_claude_plugin_source(self) -> None:
+        root_manifest = ROOT / ".claude-plugin" / "plugin.json"
+        root_skill = ROOT / "skills" / "opencode-provider-auditor" / "SKILL.md"
+        self.assertTrue(root_manifest.is_file())
+        self.assertTrue(root_skill.is_file())
+        manifest = json.loads(root_manifest.read_text())
+        self.assertEqual(manifest["name"], "opencode-provider-auditor")
+        self.assertEqual(manifest["version"], "0.1.1")
+        canonical = (
+            ROOT
+            / "plugins"
+            / "opencode-provider-auditor"
+            / "skills"
+            / "opencode-provider-auditor"
+            / "SKILL.md"
+        )
+        self.assertTrue(canonical.is_file())
+
 
 if __name__ == "__main__":
     unittest.main()

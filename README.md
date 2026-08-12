@@ -2,6 +2,8 @@
 
 A dual Claude Code and Codex marketplace plugin for safely onboarding OpenAI-compatible routers into OpenCode.
 
+The repository root is a Claude Code plugin source for URL-based marketplaces. The mirrored package under `plugins/opencode-provider-auditor/` is the Codex marketplace source; its canonical skill and deterministic script are shared by the Claude entrypoint.
+
 It discovers every advertised model, dry-runs a bounded probe plan, verifies live availability and model capabilities, calculates test cost, renders a secret-free OpenCode configuration, and applies it atomically with backup and rollback.
 
 ## Safety properties
