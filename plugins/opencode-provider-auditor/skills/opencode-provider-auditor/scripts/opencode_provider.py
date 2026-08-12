@@ -27,7 +27,7 @@ from typing import Any, Iterable
 
 
 SCHEMA_VERSION = 1
-USER_AGENT = "OpenCode-Provider-Auditor/0.1.0"
+USER_AGENT = "OpenCode-Provider-Auditor/0.1.1"
 REDACTION_PATTERNS = [
     re.compile(r"(?i)(authorization\s*[:=]\s*bearer\s+)[^\s,;]+"),
     re.compile(r"(?i)(api[_-]?key\s*[:=]\s*)[^\s,;]+"),

@@ -1,6 +1,6 @@
 {
   "name": "opencode-provider-auditor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Safely discover, test, cost, and configure OpenAI-compatible providers in OpenCode.",
   "author": {
     "name": "Viacheslav Kuznetsov",
