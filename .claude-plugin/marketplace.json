@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "opencode-provider-tools",
+  "description": "Tools for safely testing model routers and configuring OpenCode.",
+  "owner": {
+    "name": "Viacheslav Kuznetsov",
+    "email": "kyzdes5@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "opencode-provider-auditor",
+      "description": "Discover models, test live capabilities, calculate test cost, and configure OpenCode without embedding API keys.",
+      "source": "./plugins/opencode-provider-auditor",
+      "category": "development",
+      "homepage": "https://github.com/kyzdes/opencode-provider-auditor"
+    }
+  ]
+}

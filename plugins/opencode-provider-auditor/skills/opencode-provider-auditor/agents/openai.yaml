@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenCode Provider Auditor"
+  short_description: "Test providers and configure OpenCode safely"
+  default_prompt: "Use $opencode-provider-auditor to test this OpenAI-compatible key and configure OpenCode safely."

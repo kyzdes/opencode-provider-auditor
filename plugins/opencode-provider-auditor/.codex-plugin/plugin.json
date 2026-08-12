@@ -1,0 +1,38 @@
+{
+  "name": "opencode-provider-auditor",
+  "version": "0.1.0",
+  "description": "Safely discover, test, cost, and configure OpenAI-compatible providers in OpenCode.",
+  "author": {
+    "name": "Viacheslav Kuznetsov",
+    "email": "kyzdes5@gmail.com",
+    "url": "https://github.com/kyzdes"
+  },
+  "homepage": "https://github.com/kyzdes/opencode-provider-auditor",
+  "repository": "https://github.com/kyzdes/opencode-provider-auditor",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "openai-compatible",
+    "provider",
+    "model-audit",
+    "api-key"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OpenCode Provider Auditor",
+    "shortDescription": "Test providers and configure OpenCode safely.",
+    "longDescription": "Discover every advertised model, probe availability, tool calling, reasoning, streaming, JSON mode and parameter support, calculate test cost, and generate an atomic secret-free OpenCode configuration with backup and rollback.",
+    "developerName": "Viacheslav Kuznetsov",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Network"
+    ],
+    "defaultPrompt": [
+      "Audit this provider before adding it to OpenCode.",
+      "Test tool calling and reasoning for every model.",
+      "Configure OpenCode from this audit with a backup."
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "opencode-provider-tools",
+  "interface": {
+    "displayName": "OpenCode Provider Tools"
+  },
+  "plugins": [
+    {
+      "name": "opencode-provider-auditor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/opencode-provider-auditor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "opencode-provider-auditor",
+  "version": "0.1.0",
+  "description": "Safely discover, test, cost, and configure OpenAI-compatible providers in OpenCode.",
+  "author": {
+    "name": "Viacheslav Kuznetsov",
+    "email": "kyzdes5@gmail.com"
+  },
+  "homepage": "https://github.com/kyzdes/opencode-provider-auditor",
+  "repository": "https://github.com/kyzdes/opencode-provider-auditor",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "openai-compatible",
+    "provider",
+    "model-audit",
+    "api-key"
+  ]
+}
